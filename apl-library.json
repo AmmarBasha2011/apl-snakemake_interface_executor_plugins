@@ -1,0 +1,20 @@
+{
+  "name": "snakemake_interface_executor_plugins",
+  "package": "snakemake-interface-executor-plugins",
+  "version": "1.0.0",
+  "title": "مكتبة snakemake_interface_executor_plugins — مكتبة snakemake_interface_executor_plugins للغة APL للغة APL",
+  "description": "مكتبة snakemake_interface_executor_plugins للغة APL. كلمات عربية للغة APL تلف حزمة snakemake_interface_executor_plugins.",
+  "entry": "snakemake_interface_executor_plugins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snakemake-interface-executor-plugins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snakemake_interface_executor_plugins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snakemake_interface_executor_plugins"
+}
